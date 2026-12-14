@@ -1,0 +1,6 @@
+0 falha na textura
+110 falha no audio
+400 falha na textura
+450 falha na textura
+1000 falha na textura
+2000 falha no audio
